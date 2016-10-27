@@ -1,10 +1,6 @@
 #课程表 Schedule#    
 
-
-First Header | Second Header
------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+1. ##展现格式，生成html的表格，类似如下，字体要缩小，考虑清晰度##
 
   | 周一 | 二|三|四
 ------ | ------------- | ---|---|---
