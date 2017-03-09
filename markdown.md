@@ -28,6 +28,8 @@ markdown的简要编写风格，可以生成考试试卷，并可以进行软件
 ## stack overflow 上有相关资源及讨论 ##
 [Stack Overflow Has Open Sourced Markdown/C#](https://www.infoq.com/news/2009/12/Markdown-Sharp)
 
+[How would you go about parsing Markdown? ](http://stackoverflow.com/questions/605434/how-would-you-go-about-parsing-markdown?rq=1
+)
 
 ## 一个markdown各种实现的对比网站##
 [BabelMark](https://babelmark.github.io)
@@ -36,3 +38,7 @@ markdown的简要编写风格，可以生成考试试卷，并可以进行软件
 
 
 ## Top 20 NuGet packages for Markdown](http://nugetmusthaves.com/Tag/Markdown) ##
+
+
+## Online parser ##
+[Dillinger](http://dillinger.io/)
