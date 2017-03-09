@@ -1,12 +1,16 @@
 markdown的简要编写风格，可以生成考试试卷，并可以进行软件自动改卷。
 
 ## 起步：如何编写markdown编辑器？ ##
+
 下面一些初级实现，可以引导入门
+
 1. [国内示例一](http://1ke.co/course/717)
 上述示例采取的是[markdown-js](https://github.com/evilstreak/markdown-js),该项目中有示例。
 - [ ] 试用编写（asp.net mvc，.js加载有问题）
 - [x] 如何进行再开发，markdown-js中有相关设计实现，如下文字：
+
 > Being easily extensible to add new dialects without having to rewrite the entire parsing mechanics
+
 1. [一个 Markdown 编辑器的实现](http://egrcc.github.io/2015/04/12/mango-tutorial/)
 1. [ROCK! MARKDOWN 编辑器开发简记](http://leonshi.com/2013/08/23/rock-markdown-editor-develop-notes/)
 1. 
@@ -18,3 +22,14 @@ markdown的简要编写风格，可以生成考试试卷，并可以进行软件
 1. evernote国际网站：
 - [ ] 这些大网站是否将相关功能共享出来，或者可以“借用”，即提供相关功能给第三方使用？
 
+
+[Build an Amazing Markdown Editor Using Visual Studio Code and Pandoc](http://thisdavej.com/build-an-amazing-markdown-editor-using-visual-studio-code-and-pandoc/)
+
+## stack overflow 上有相关资源及讨论 ##
+[Stack Overflow Has Open Sourced Markdown/C#](https://www.infoq.com/news/2009/12/Markdown-Sharp)
+
+
+## 一个markdown各种实现的对比网站
+[BabelMark](https://babelmark.github.io)
+
+[markdig Markdig is a fast, powerful, CommonMark compliant, extensible Markdown processor for .NET.](https://github.com/lunet-io/markdig)
