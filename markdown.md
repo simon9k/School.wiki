@@ -40,5 +40,5 @@ markdown的简要编写风格，可以生成考试试卷，并可以进行软件
 ## Top 20 NuGet packages for Markdown](http://nugetmusthaves.com/Tag/Markdown) ##
 
 
-## Online parser ##
+## Online Markdown editor ##
 [Dillinger](http://dillinger.io/)
