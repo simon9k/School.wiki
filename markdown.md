@@ -1,5 +1,11 @@
 markdown的简要编写风格，可以生成考试试卷，并可以进行软件自动改卷。
 
+## 特征 ##
+1. 类似马克飞象
+1. 可插入答案
+1. 可进入“答题”模式
+1. 可自动批改
+
 ## Diversity ##
 * 多种Markdown演化出来
 * 有多种语言实现markdown
@@ -56,3 +62,5 @@ markdown的简要编写风格，可以生成考试试卷，并可以进行软件
 
 ## Online Markdown editor ##
 [Dillinger](http://dillinger.io/)
+
+
