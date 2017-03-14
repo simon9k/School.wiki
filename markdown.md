@@ -39,6 +39,7 @@ markdown的简要编写风格，可以生成考试试卷，并可以进行软件
 1. [Mango](https://github.com/egrcc/Mango)
 1. [映像笔记的---马克飞象](https://maxiang.io/)
 1. 有道云笔记
+1. 为知笔记
 1. evernote国际网站：
 - [ ] 这些大网站是否将相关功能共享出来，或者可以“借用”，即提供相关功能给第三方使用？
 1. [showdownjs](https://github.com/showdownjs/showdown)
