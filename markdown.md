@@ -71,6 +71,10 @@ PLAT](http://alternativeto.net/software/marxico/)
 ## Credits
 **Marxico** was first built upon [Dillinger][5], and the newest version is almost based on the awesome [StackEdit][6]. Acknowledgments to them and other incredible open source projects!
 
+## stackedit
+  [^stackedit]: [StackEdit](https://stackedit.io/) is a full-featured, open-source Markdown editor based on PageDown, the Markdown library used by Stack Overflow and the other Stack Exchange sites.
+
+##Dillinger
 What’s the deal with Dillinger?
 Dillinger is an online cloud-enabled, HTML5, buzzword-filled Markdown editor.
 
