@@ -68,3 +68,12 @@ PLAT](http://alternativeto.net/software/marxico/)
 [Dillinger](http://dillinger.io/)
 
 
+## Credits
+**Marxico** was first built upon [Dillinger][5], and the newest version is almost based on the awesome [StackEdit][6]. Acknowledgments to them and other incredible open source projects!
+
+What’s the deal with Dillinger?
+Dillinger is an online cloud-enabled, HTML5, buzzword-filled Markdown editor.
+
+Dillinger was first designed and developed by @joemccann because he needed a decent Markdown editor. 2014, it got redesigned and coded by @mrtnbroder.
+
+Dillinger is a 100% open source project so fork the code and contribute!
