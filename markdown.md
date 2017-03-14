@@ -43,6 +43,7 @@ markdown的简要编写风格，可以生成考试试卷，并可以进行软件
 1. evernote国际网站：
 - [ ] 这些大网站是否将相关功能共享出来，或者可以“借用”，即提供相关功能给第三方使用？
 1. [showdownjs](https://github.com/showdownjs/showdown)
+1. [stackedit](https://stackedit.io/)
 
 [Build an Amazing Markdown Editor Using Visual Studio Code and Pandoc](http://thisdavej.com/build-an-amazing-markdown-editor-using-visual-studio-code-and-pandoc/)
 
